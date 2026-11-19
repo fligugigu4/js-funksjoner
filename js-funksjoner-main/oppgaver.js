@@ -26,7 +26,7 @@ function hilsen(navn) {
   console.log(`Hei, ${navn}`)
 }
 
-hilsen("Theo")
+hilsen("Ola")
 
 // Oppgave 2: Hvor mange blokker trengs til gulvet i en hytte på 4 x 5 blokker?
 //     Returner arealet av et rektangel (bredde ganger høyde)
@@ -40,16 +40,20 @@ rektangelAreal(4, 5)
 //     Gjør om celsius til fahrenheit.  Formel: F = C * 9/5 + 32
 //     (Den motsatte formelen er C = (F - 32) * 5/9.)
 function celsiusTilFahrenheit(celsius) {
-  // LØSNING
+  console.log((celsius * 1.8) + (32))
 }
 
+celsiusTilFahrenheit(0)
 
 // ---------- GUL ----------
 
 // Oppgave 4: Værappen skal regne ut ukas gjennomsnitt. Første steg: summen.
 //     Returner summen av alle tallene i en array. Bruk en for-løkke.
 function sum(tall) {
-  // LØSNING
+  for (0, dager <= 7, dager++) {
+    console.log("fuck")
+  }
+
 }
 
 // Oppgave 5: Returner gjennomsnittet av tallene. Gjenbruk sum()!
