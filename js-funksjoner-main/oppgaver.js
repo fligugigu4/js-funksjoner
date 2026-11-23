@@ -49,12 +49,17 @@ celsiusTilFahrenheit(0)
 
 // Oppgave 4: Værappen skal regne ut ukas gjennomsnitt. Første steg: summen.
 //     Returner summen av alle tallene i en array. Bruk en for-løkke.
-function sum(tall) {
-  for (0, dager <= 7, dager++) {
-    console.log("fuck")
-  }
 
+let uke = []
+
+function sum(tall) {
+  for (let dager = 0; dager < 7; dager++) {
+    uke[dager] = tall[dager]
+    console.log(uke)
+  }
 }
+
+sum([1, 2, 1, 1, 4, 2, 3])
 
 // Oppgave 5: Returner gjennomsnittet av tallene. Gjenbruk sum()!
 function gjennomsnitt(tall) {
