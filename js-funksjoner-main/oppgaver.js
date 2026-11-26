@@ -59,7 +59,7 @@ function sum(tall) {
   }
 }
 
-sum([1, 2, 1, 1, 4, 2, 3])
+
 
 // Oppgave 5: Returner gjennomsnittet av tallene. Gjenbruk sum()!
 function gjennomsnitt(tall) {
@@ -109,8 +109,12 @@ const runder = [120, 85, 140, 95, 110];
 // skal inkluderes i brukernavnet. Vi får da: Gamertag = navn + tall.
 //     lagGamertag("Ola", 99) -> "Ola99"
 function lagGamertag(navn, tall) {
-  // LØSNING
+  let gamertag = navn + tall
+
+  console.log(gamertag)
 }
+
+lagGamertag("Ola", 99)
 
 
 // Oppgave 11: Er spilleren gammel nok til spillet? Returner true eller false.
@@ -118,8 +122,15 @@ function lagGamertag(navn, tall) {
 //     erGammelNok(18, 18) -> true
 //     Tips: return alder >= grense;  (sammenligningen gir true/false)
 function erGammelNok(alder, grense) {
-  // LØSNING
+  if (alder < grense)
+    console.log("false")
+  
+  else if (alder >= grense)
+    console.log("true")
+
 }
+
+erGammelNok(16, 18)
 
 // Oppgave 12: BreiLAN innfører billettpriser. VG1 betaler 100 kr og resten av skolen 150 kr.
 //     Lag en funksjon som sjekker om eleven går på VG1 og gir riktig pris.
@@ -127,9 +138,12 @@ function erGammelNok(alder, grense) {
 //     billettpris(false) -> 150
 //     Tips: bruk if og else.
 function billettpris(erVG1) {
-  // LØSNING
+  if (erVG1 = true)
+    console.log("100")
+
 }
 
+billettpris(true)
 
 // ---------- GUL ----------
 
@@ -144,8 +158,20 @@ function billettpris(erVG1) {
 //
 //     Tips: andel = antall i valgt fraksjon / totalt * 100
 function velgFraksjon(alliance, horde, valg) {
-  // LØSNING
+  if (alliance < horde, valg = alliance)
+    console.log("Welcome to the Alliance!")
+
+  else if (alliance > horde, valg = horde)
+    console.log("Welcome to the Horde!")
+
+  else if (alliance = horde)
+    console.log("Welcome to the", valg, "!")
+
+  else
+    console.log("The faction is currently unavailable on this ruleset due to population imbalance")
 }
+
+velgFraksjon(1, 1, alliance)
 
 // Oppgave 14: Hvor mange runder fikk laget MER enn grensen?
 //     antallOver(runder, 100) -> 3
